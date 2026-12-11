@@ -11,17 +11,17 @@ date: 2023-03-02 20:54:28
 
 下载附件
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%E6%A2%85%E8%8A%B1%E9%A6%99%E4%B9%8B%E8%8B%A6%E5%AF%92%E6%9D%A5/meihuai.jpg)
+![](/img/posts/ctf-misc/108-1f2e8a.webp)
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%E6%A2%85%E8%8A%B1%E9%A6%99%E4%B9%8B%E8%8B%A6%E5%AF%92%E6%9D%A5/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-03-02%20204417.jpg)
+![](/img/posts/ctf-misc/104-40e8b7.webp)
 
 ？
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%E6%A2%85%E8%8A%B1%E9%A6%99%E4%B9%8B%E8%8B%A6%E5%AF%92%E6%9D%A5/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-03-02%20204806.jpg)
+![](/img/posts/ctf-misc/105-2ba24b.webp)
 
 这是啥？？？
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%E6%A2%85%E8%8A%B1%E9%A6%99%E4%B9%8B%E8%8B%A6%E5%AF%92%E6%9D%A5/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-03-02%20204927.jpg)
+![](/img/posts/ctf-misc/106-81d2fa.webp)
 
 坐标？
 
@@ -37,7 +37,7 @@ plt.show()
 
 记得ascii里坐标要把括号都去掉
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%E6%A2%85%E8%8A%B1%E9%A6%99%E4%B9%8B%E8%8B%A6%E5%AF%92%E6%9D%A5/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-03-02%20205241.jpg)
+![](/img/posts/ctf-misc/107-69a7db.webp)
 
 ```
 flag{40fc0a979f759c8892f4dc045e28b820}

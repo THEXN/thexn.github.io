@@ -11,11 +11,11 @@ date: 2023-03-02 21:15:28
 
 下载附件，看眼题目
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%E7%A9%BF%E8%B6%8A%E6%97%B6%E7%A9%BA%E7%9A%84%E6%80%9D%E5%BF%B5/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-03-02%20205915.jpg)
+![](/img/posts/ctf-misc/111-78e319.webp)
 
 是个MP3文件，丢Audacity里面
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%E7%A9%BF%E8%B6%8A%E6%97%B6%E7%A9%BA%E7%9A%84%E6%80%9D%E5%BF%B5/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-03-02%20211202.jpg)
+![](/img/posts/ctf-misc/112-35e2f0.webp)
 
 好像是莫斯电码，但是中间又有杂乱的音，看了眼其他大佬的博客，可能是下载会有问题
 

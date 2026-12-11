@@ -11,11 +11,11 @@ date: 2022-11-13 19:47:51
 
 下载附件，得到一张图片biubiu.jpg
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/BUUCTF-Misc-%E4%BD%A0%E7%AB%9F%E7%84%B6%E8%B5%B6%E6%88%91%E8%B5%B0/biubiu.jpg)
+![](/img/posts/ctf-misc/146-09425e.webp)
 
 图片题第一步是查看属性，无果，lsb隐写，也没有，那么接下来用010打开，拉到最后面
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/BUUCTF-Misc-%E4%BD%A0%E7%AB%9F%E7%84%B6%E8%B5%B6%E6%88%91%E8%B5%B0/image-6-1024x699.png)
+![](/img/posts/ctf-misc/147-2cb220.webp)
 
 轻易地发现了flag
 

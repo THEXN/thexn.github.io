@@ -15,7 +15,7 @@ date: 2022-11-11 21:16:28
 
 看到gif理所当然要把它拆开，使用gif在线拆解：https://uutool.cn/gif2img/
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E9%87%91%E4%B8%89%E8%83%96/image-1024x688.png)
+![](/img/posts/ctf-misc/131-47587e.webp)
 
 太明显了
 

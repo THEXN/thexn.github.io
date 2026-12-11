@@ -11,9 +11,9 @@ date: 2022-11-13 21:14:57
 
 下载附件，根据提示，我TM直接ARCHPR暴力破解
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/BUUCTF-Misc-rar/image-23.png)
+![](/img/posts/ctf-misc/165-abd9a6.webp)
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/BUUCTF-Misc-rar/image-24.png)
+![](/img/posts/ctf-misc/166-7e1e3e.webp)
 
 密码8795
 

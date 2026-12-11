@@ -11,7 +11,7 @@ date: 2022-11-13 20:47:48
 
 下载附件，得到一张图片
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/BUUCTF-Misc-%E6%96%87%E4%BB%B6%E4%B8%AD%E7%9A%84%E7%A7%98%E5%AF%86/%E5%9B%BE%E7%89%87%E4%B8%AD%E7%9A%84%E7%A7%98%E5%AF%86-614x1024.jpeg)
+![](/img/posts/ctf-misc/153-a2b3d3.webp)
 
 俺はモンキー　D　ルフィー、海贼王になる男だ！
 

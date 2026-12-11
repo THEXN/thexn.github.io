@@ -9,7 +9,7 @@ date: 2024-03-01 20:08:43
 
 下载附件，文件有点多
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%5BACTF%E6%96%B0%E7%94%9F%E8%B5%9B2020%5Doutguess/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-03-04%20105053.jpg)
+![](/img/posts/ctf-misc/063-3ba206.webp)
 
 一个一个来看吧
 
@@ -21,7 +21,7 @@ tmp\\huhuhu\\.\_flag.txt:
 
 tmp\\huhuhu\\.\_mmm.txt:
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%5BACTF%E6%96%B0%E7%94%9F%E8%B5%9B2020%5Doutguess/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-03-04%20105505.jpg)
+![](/img/posts/ctf-misc/064-eef2ed.webp)
 
 ?这两不是一个样吗
 
@@ -36,13 +36,13 @@ flag在哪？
 
 mmm.jpg
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%5BACTF%E6%96%B0%E7%94%9F%E8%B5%9B2020%5Doutguess/mmm.jpg)
+![](/img/posts/ctf-misc/068-f024e4.webp)
 
 继续看，下面有其他文件是重复的，不写进来了
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%5BACTF%E6%96%B0%E7%94%9F%E8%B5%9B2020%5Doutguess/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-03-04%20110444.jpg)
+![](/img/posts/ctf-misc/065-ea4aa0.webp)
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%5BACTF%E6%96%B0%E7%94%9F%E8%B5%9B2020%5Doutguess/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-03-04%20110629.jpg)
+![](/img/posts/ctf-misc/066-e49c7e.webp)
 
 社会主义核心价值观加密/解密
 
@@ -56,7 +56,7 @@ abc
 outguess -k "abc" -r mmm.jpg mmm.txt
 ```
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%5BACTF%E6%96%B0%E7%94%9F%E8%B5%9B2020%5Doutguess/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-03-04%20111311.jpg)
+![](/img/posts/ctf-misc/067-a5684e.webp)
 
 ```
 flag{gue33_Gu3Ss!2020}

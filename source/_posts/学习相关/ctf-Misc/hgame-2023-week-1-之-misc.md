@@ -31,27 +31,27 @@ hgame{Welcome_To_HGAME2023!}
 
 由于惯性思维，我使用了foremost对其进行分离，再对其进行rar伪加密修复，但是解压出来的图片是损坏的，在学长的提示后，我使用了纯手动分离
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/HGAME%202023%20Week%201%20%E4%B9%8B%20misc/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-01-08%20202732.jpg)
+![](/img/posts/ctf-misc/172-144614.webp)
 
 导出http流
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/HGAME%202023%20Week%201%20%E4%B9%8B%20misc/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-01-08%20203236.jpg)
+![](/img/posts/ctf-misc/173-8cf547.webp)
 
 打开会发现损坏，猜测为rar伪加密
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/HGAME%202023%20Week%201%20%E4%B9%8B%20misc/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-01-08%20203413.jpg)
+![](/img/posts/ctf-misc/174-8e628f.webp)
 
 010打开，先去除冗余
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/HGAME%202023%20Week%201%20%E4%B9%8B%20misc/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-01-08%20203647.jpg)
+![](/img/posts/ctf-misc/175-488170.webp)
 
 再修改第二十四位为0
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/HGAME%202023%20Week%201%20%E4%B9%8B%20misc/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-01-08%20203922.jpg)
+![](/img/posts/ctf-misc/176-6df43f.webp)
 
 解压出来的图片是全黑的，但是没有关系，使用在线exif信息查看器
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/HGAME%202023%20Week%201%20%E4%B9%8B%20misc/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-01-08%20204438.jpg)
+![](/img/posts/ctf-misc/177-bb095c.webp)
 
 最后根据提示写出flag
 
@@ -63,13 +63,13 @@ hgame{116_24_1148_E_39_54_5418_N}
 
 下载附件，得到一张图片
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/HGAME%202023%20Week%201%20%E4%B9%8B%20misc/secret.png)
+![](/img/posts/ctf-misc/183-c9887e.webp)
 
 既然是图片题，那就老思路：先属性再lsb，010看眼后进行分离
 
 然后发现了这些
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/HGAME%202023%20Week%201%20%E4%B9%8B%20misc/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-01-08%20205038.jpg)
+![](/img/posts/ctf-misc/178-7a98af.webp)
 
 > Sure eno ugh, you still remember what we talked about at that time! This is part of the secret: `hgame{U_ Kn0w_LSB&W`.I put the rest of the content here, https://drive.go ogle.com/file/d/ 13kBos3Ixlfwkf3e 0z0kJTEqBxm7RUk- G/view?usp=sharing, if you direc tly access the google drive cloud disk download in China, it wil l be very slow, you can try to use Scientific In ternet access solves the problem of slowor inac cessible  
 > access to external netw ork resources. This is my favori te music, there is another part of the secret in the music, I use Steghide to en crypt, the password is also the 6-digit password we agreed at th e time, even if someone else finds out here, it should not be so easy to crack ( ( hope s
@@ -85,7 +85,7 @@ steghide extract -sf /root/桌面/Bossanova.wav -p 123456
 
 得到另一半flag
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/HGAME%202023%20Week%201%20%E4%B9%8B%20misc/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-01-08%20210821.jpg)
+![](/img/posts/ctf-misc/179-aa9e79.webp)
 
 做的过程中，出现过steghide成功分离后，flag.txt文件内没有任何信息的情况，问题应该是在将文件传递到虚拟机的过程中丢失了信息
 
@@ -97,15 +97,15 @@ hgame{U_Kn0w_LSB&Wav^Mp3_Stego}
 
 下载附件，得到一张图片
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/HGAME%202023%20Week%201%20%E4%B9%8B%20misc/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-01-08%20211735.jpg)
+![](/img/posts/ctf-misc/180-bc5d94.webp)
 
 根据提示，应该是高宽隐写
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/HGAME%202023%20Week%201%20%E4%B9%8B%20misc/%E9%AB%98%E5%AE%BD.jpg)
+![](/img/posts/ctf-misc/182-894ef2.webp)
 
 得到flag
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/HGAME%202023%20Week%201%20%E4%B9%8B%20misc/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-01-08%20211946.jpg)
+![](/img/posts/ctf-misc/181-d8cb06.webp)
 
 ```
 hgame{e99p1ant_want_a_girlfriend_qq_524306184}

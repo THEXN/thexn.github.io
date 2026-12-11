@@ -11,11 +11,11 @@ date: 2022-11-18 20:09:41
 
 下载附件，得到一张图片
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/monster.jpg)
+![](/img/posts/ctf-misc/186-a9c419.webp)
 
 又是图片题啊（思索）
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-18%20195104.jpg)
+![](/img/posts/ctf-misc/016-ad3123.webp)
 
 康康我发现了什么！一串二进制！
 
@@ -23,11 +23,11 @@ date: 2022-11-18 20:09:41
 
 当时没想到，后面做了同样类型的题才知道方法
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-18%20200402.jpg)
+![](/img/posts/ctf-misc/017-e91a88.webp)
 
 先转16进制
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-18%20200701.jpg)
+![](/img/posts/ctf-misc/018-fb05b7.webp)
 
 再转到ascii
 

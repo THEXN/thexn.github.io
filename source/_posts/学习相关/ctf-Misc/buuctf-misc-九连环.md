@@ -11,29 +11,29 @@ date: 2022-11-27 21:27:36
 
 下载附件，得到一张图片
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/123456cry.jpg)
+![](/img/posts/ctf-misc/133-9a5197.webp)
 
 先看属性，没有，lsb，没有。010打开
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-27%20210748.jpg)
+![](/img/posts/ctf-misc/052-9dfeab.webp)
 
 嗯？
 
 打开kali，foremost分离
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-27%20210944.jpg)
+![](/img/posts/ctf-misc/053-d47553.webp)
 
 但是他被锁了
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-27%20211114.jpg)
+![](/img/posts/ctf-misc/054-c65908.webp)
 
 孩子文件打不开，多半是伪加密吧
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-27%20211419.jpg)
+![](/img/posts/ctf-misc/055-57c444.webp)
 
 解压出来一张图片加一个压缩包，压缩包内有个flag.txt，那么按道理压缩包密码就呆在图片里
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/good-%E5%B7%B2%E5%90%88%E5%B9%B6.jpg)
+![](/img/posts/ctf-misc/171-90fe2c.webp)
 
 这是解压出来的图片
 
@@ -49,11 +49,11 @@ steghide extract -sf test.jpg -p 123456
 
 我们用`steghide extract -sf good-已合并.jpg`
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-27%20212340.jpg)
+![](/img/posts/ctf-misc/056-703648.webp)
 
 ...？有没有一种可能，我不知道他是什么编码，不过有`bV1g6t5wZDJif^J7`就够了？
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-27%20212648.jpg)
+![](/img/posts/ctf-misc/057-af0698.webp)
 
 果然密码就是`bV1g6t5wZDJif^J7`
 

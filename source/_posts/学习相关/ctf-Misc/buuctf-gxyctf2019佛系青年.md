@@ -11,19 +11,19 @@ date: 2023-02-25 15:38:44
 
 下载附件
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%5BGXYCTF2019%5D%E4%BD%9B%E7%B3%BB%E9%9D%92%E5%B9%B4/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-02-25%20151850.jpg)
+![](/img/posts/ctf-misc/088-24b996.webp)
 
 密码多半在图片里找
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%5BGXYCTF2019%5D%E4%BD%9B%E7%B3%BB%E9%9D%92%E5%B9%B4/1.png)
+![](/img/posts/ctf-misc/091-d0034b.webp)
 
 一顿操作猛如虎，发现啥都发现不了，重新回去审视这个压缩包
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%5BGXYCTF2019%5D%E4%BD%9B%E7%B3%BB%E9%9D%92%E5%B9%B4/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-02-25%20152751.jpg)
+![](/img/posts/ctf-misc/089-6116d7.webp)
 
 奶奶的，玩阴的是吧，这TM不是伪加密吗
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E7%AC%AC%E4%BA%8C%E9%A1%B5/%5BGXYCTF2019%5D%E4%BD%9B%E7%B3%BB%E9%9D%92%E5%B9%B4/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202023-02-25%20153050.jpg)
+![](/img/posts/ctf-misc/090-94f7b2.webp)
 
 一眼与佛论禅
 

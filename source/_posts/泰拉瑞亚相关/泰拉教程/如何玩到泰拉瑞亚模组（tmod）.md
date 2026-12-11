@@ -9,9 +9,9 @@ date: 2022-11-21 13:25:10
 
 **首先你要知道tmod的要使用tmod的专属的启动方式，我们称之为tml**
 
-**[点我前往下载页面](https://niaoluo.top/fwq/fwqzyz/nlfwqzyz-zlxz/)**
+**[点我前往下载页面](/2022/11/16/%E6%B3%B0%E6%8B%89%E7%91%9E%E4%BA%9A%E7%9B%B8%E5%85%B3/%E6%B3%B0%E6%8B%89%E6%9C%8D%E5%8A%A1%E5%99%A8/%E8%B5%84%E6%BA%90%E4%B8%8B%E8%BD%BD/)**
 
-首先确保你原版泰拉瑞亚能打开，且系统为x64位！！！原版打开都有问题[戳我](https://niaoluo.top/2022/11/17/%e6%b3%b0%e6%8b%89%e7%91%9e%e4%ba%9a%e6%89%93%e4%b8%8d%e5%bc%80%e5%b8%b8%e8%a7%81%e9%97%ae%e9%a2%98%e8%a7%a3%e7%ad%94v2-1/)
+首先确保你原版泰拉瑞亚能打开，且系统为x64位！！！原版打开都有问题[戳我](/2022/11/17/%E6%B3%B0%E6%8B%89%E7%91%9E%E4%BA%9A%E7%9B%B8%E5%85%B3/%E6%B3%B0%E6%8B%89%E6%95%99%E7%A8%8B/%E6%B3%B0%E6%8B%89%E7%91%9E%E4%BA%9A%E6%89%93%E4%B8%8D%E5%BC%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94/)
 
 我们分两种情况，你购买了泰拉瑞亚正版和没购买泰拉瑞亚正版
 
@@ -23,11 +23,11 @@ date: 2022-11-21 13:25:10
 
 1.进入群网站（请见群公告），点击上方导航栏的服务器资源站后，点击本站直链下载
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/tml/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-21%20134827.jpg)
+![](/img/posts/terraria-tml/005-c93866.webp)
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/tml/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE-2022-11-21-130917-1024x684.jpg)
+![](/img/posts/terraria-tml/001-7203d3.webp)
 
-2.如果你是懒鬼，直接点击“点我下载整合包”，然后[戳我](https://niaoluo.top/2022/11/21/%e5%a6%82%e4%bd%95%e7%8e%a9%e5%88%b0%e6%b3%b0%e6%8b%89%e7%91%9e%e4%ba%9a%e6%a8%a1%e7%bb%84%ef%bc%88tmod%ef%bc%89/#打开tml)
+2.如果你是懒鬼，直接点击“点我下载整合包”，然后[戳我](#打开tml)
 
 3.如果你想细分，就选择你想玩的tml版本，点击下载
 
@@ -35,21 +35,21 @@ date: 2022-11-21 13:25:10
 
 **正确放置示例**
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/tml/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-21%20132159.jpg)
+![](/img/posts/terraria-tml/003-83a398.webp)
 
 **错误放置示例**
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/tml/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-21%20132142.jpg)
+![](/img/posts/terraria-tml/002-4aed89.webp)
 
 视频讲解：
 
 接下来安装.net 8（1449现在需要.net8，向下兼容）
 
-[点我前往群资源站.net8.0下载地址](https://niaoluo.top/fwq/fwqzyz/nlfwqzyz-zlxz/#泰拉瑞亚要的运行环境)，打开后是无脑安装
+[点我前往群资源站.net8.0下载地址](/2022/11/16/%E6%B3%B0%E6%8B%89%E7%91%9E%E4%BA%9A%E7%9B%B8%E5%85%B3/%E6%B3%B0%E6%8B%89%E6%9C%8D%E5%8A%A1%E5%99%A8/%E8%B5%84%E6%BA%90%E4%B8%8B%E8%BD%BD/#泰拉瑞亚要的运行环境)，打开后是无脑安装
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/tml/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-21%20134104.jpg)
+![](/img/posts/terraria-tml/004-a575f5.webp)
 
-运行start-tModLoader.bat，理论上就可以打开玩到游戏了，如果有报错，请参照[该处](https://niaoluo.top/2022/11/17/%e6%b3%b0%e6%8b%89%e7%91%9e%e4%ba%9a%e6%89%93%e4%b8%8d%e5%bc%80%e5%b8%b8%e8%a7%81%e9%97%ae%e9%a2%98%e8%a7%a3%e7%ad%94v2-1/)
+运行start-tModLoader.bat，理论上就可以打开玩到游戏了，如果有报错，请参照[该处](/2022/11/17/%E6%B3%B0%E6%8B%89%E7%91%9E%E4%BA%9A%E7%9B%B8%E5%85%B3/%E6%B3%B0%E6%8B%89%E6%95%99%E7%A8%8B/%E6%B3%B0%E6%8B%89%E7%91%9E%E4%BA%9A%E6%89%93%E4%B8%8D%E5%BC%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94/)
 
 ## 接下来是模组的安装
 
@@ -65,15 +65,15 @@ date: 2022-11-21 13:25:10
 
 ## 方法一（此方法不够准确，建议使用更下面的方法）
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/tml/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-21%20150923.jpg)
+![](/img/posts/terraria-tml/006-794584.webp)
 
 以这个mod为例，对其剪切并且粘贴到图示路径文件夹内（要先打开过tml一遍才会有这个文件夹）
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/tml/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-21%20151937.jpg)
+![](/img/posts/terraria-tml/007-39efdd.webp)
 
 **1.4.3.6tml的tmod文件路径**
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/tml/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-21%20152338.jpg)
+![](/img/posts/terraria-tml/008-b0f05d.webp)
 
 **1.3.5.3tml的tmod文件路径**
 
@@ -81,15 +81,15 @@ date: 2022-11-21 13:25:10
 
 ## 方法二
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/tml/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-21%20153110.jpg)
+![](/img/posts/terraria-tml/010-c500c3.webp)
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/tml/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-21%20153223.jpg)
+![](/img/posts/terraria-tml/011-496a51.webp)
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/tml/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-21%20153241.jpg)
+![](/img/posts/terraria-tml/012-e4e3ca.webp)
 
 **就能找到mods文件夹**
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/tml/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-11-21%20152556.jpg)
+![](/img/posts/terraria-tml/009-74f899.webp)
 
 **正确放置示例**
 
