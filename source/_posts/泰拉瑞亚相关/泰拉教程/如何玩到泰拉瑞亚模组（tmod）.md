@@ -57,7 +57,7 @@ date: 2022-11-21 13:25:10
 
 如果是正版steam，使用UU加速器进入steam创意工坊直接订阅就可以使用
 
-如果不是，并且需要在本站获取tmod资源，请[点击此处](https://www.123pan.com/s/x6kKVv-qyhe)前往下载tmod
+如果不是，并且需要在本站获取tmod资源，原123云盘链接已失效（暂占位，如需下载请加群）
 
 **(推荐)**或者看下面的视频：`https://www.bilibili.com/video/BV1uA4m1V7wi/`
 
