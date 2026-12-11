@@ -9,35 +9,18 @@ date: 2023-02-20 23:46:44
 ---
 
 *   **第一章编程作业1**
-    *   [**This is my first c program**](https://niaoluo.top/2023/02/21/this-is-my-first-c-program/)
-    *   **[输入三个整数a、b、c，计算a+bxc](https://niaoluo.top/2023/02/21/输入三个整数a、b、c，计算abxc/)**
+    *   [**This is my first c program**](/2023/02/21/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/C%E8%AF%AD%E8%A8%80/this-is-my-first-c-program/)
+    *   **[输入三个整数a、b、c，计算a+bxc](/2023/02/21/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/C%E8%AF%AD%E8%A8%80/%E8%BE%93%E5%85%A5%E4%B8%89%E4%B8%AA%E6%95%B4%E6%95%B0a%E3%80%81b%E3%80%81c%EF%BC%8C%E8%AE%A1%E7%AE%97abxc/)**
 *   **第一章编程作业2**
-    *   **[例题1-3](https://niaoluo.top/2023/02/21/%e7%ac%ac%e4%ba%8c%e7%ab%a0%e7%bc%96%e7%a8%8b%e4%bd%9c%e4%b8%9a2-%e4%be%8b%e9%a2%981-3/)**
-    *   **[例题1-4](https://niaoluo.top/2023/02/21/%e7%ac%ac%e4%b8%80%e7%ab%a0%e7%bc%96%e7%a8%8b%e4%bd%9c%e4%b8%9a2-%e4%be%8b%e9%a2%981-4/)**
-    *   **[例题1-5](https://niaoluo.top/2023/02/21/%e7%ac%ac%e4%b8%80%e7%ab%a0%e7%bc%96%e7%a8%8b%e4%bd%9c%e4%b8%9a2-%e4%be%8b%e9%a2%981-5/)**
-    *   **[例题1-6](https://niaoluo.top/2023/02/21/%e7%ac%ac%e4%b8%80%e7%ab%a0%e7%bc%96%e7%a8%8b%e4%bd%9c%e4%b8%9a2-%e4%be%8b%e9%a2%981-6/)**
-    *   **[例题1-7](https://niaoluo.top/2023/02/21/%e7%ac%ac%e4%b8%80%e7%ab%a0%e7%bc%96%e7%a8%8b%e4%bd%9c%e4%b8%9a2-%e4%be%8b%e9%a2%981-7/)**
-    *   **[例题1-8](https://niaoluo.top/2023/02/21/%e7%ac%ac%e4%b8%80%e7%ab%a0%e7%bc%96%e7%a8%8b%e4%bd%9c%e4%b8%9a2-%e4%be%8b%e9%a2%981-8/)**
-    *   **[例题1-9](https://niaoluo.top/2023/02/21/%e7%ac%ac%e4%b8%80%e7%ab%a0%e7%bc%96%e7%a8%8b%e4%bd%9c%e4%b8%9a2-%e4%be%8b%e9%a2%981-9/)**
-    *   **[例题1-10](https://niaoluo.top/2023/02/21/%e7%ac%ac%e4%b8%80%e7%ab%a0%e7%bc%96%e7%a8%8b%e4%bd%9c%e4%b8%9a2-%e4%be%8b%e9%a2%981-10/)**
+    *   **[例题1-3](/2023/02/21/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/C%E8%AF%AD%E8%A8%80/%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%BC%96%E7%A8%8B%E4%BD%9C%E4%B8%9A2-%E4%BE%8B%E9%A2%981-3/)**
+    *   **[例题1-4](/2023/02/21/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/C%E8%AF%AD%E8%A8%80/%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%BC%96%E7%A8%8B%E4%BD%9C%E4%B8%9A2-%E4%BE%8B%E9%A2%981-4/)**
+    *   **[例题1-5](/2023/02/21/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/C%E8%AF%AD%E8%A8%80/%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%BC%96%E7%A8%8B%E4%BD%9C%E4%B8%9A2-%E4%BE%8B%E9%A2%981-5/)**
+    *   **[例题1-6](/2023/02/21/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/C%E8%AF%AD%E8%A8%80/%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%BC%96%E7%A8%8B%E4%BD%9C%E4%B8%9A2-%E4%BE%8B%E9%A2%981-6/)**
+    *   **[例题1-7](/2023/02/21/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/C%E8%AF%AD%E8%A8%80/%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%BC%96%E7%A8%8B%E4%BD%9C%E4%B8%9A2-%E4%BE%8B%E9%A2%981-7/)**
+    *   **[例题1-8](/2023/02/21/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/C%E8%AF%AD%E8%A8%80/%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%BC%96%E7%A8%8B%E4%BD%9C%E4%B8%9A2-%E4%BE%8B%E9%A2%981-8/)**
+    *   **[例题1-9](/2023/02/21/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/C%E8%AF%AD%E8%A8%80/%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%BC%96%E7%A8%8B%E4%BD%9C%E4%B8%9A2-%E4%BE%8B%E9%A2%981-9/)**
+    *   **[例题1-10](/2023/02/21/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/C%E8%AF%AD%E8%A8%80/%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%BC%96%E7%A8%8B%E4%BD%9C%E4%B8%9A2-%E4%BE%8B%E9%A2%981-10/)**
 *   **第二章编程作业2**
-    *   **[输出n的8进制与16进制形式](https://niaoluo.top/2023/02/21/%e8%be%93%e5%87%ban%e7%9a%848%e8%bf%9b%e5%88%b6%e4%b8%8e16%e8%bf%9b%e5%88%b6%e5%bd%a2%e5%bc%8f/)**
-    *   **[在20个宽度内输出x（保留3位小数](https://niaoluo.top/2023/02/21/%e5%9c%a820%e4%b8%aa%e5%ae%bd%e5%ba%a6%e5%86%85%e8%be%93%e5%87%bax%ef%bc%88%e4%bf%9d%e7%95%993%e4%bd%8d%e5%b0%8f%e6%95%b0/)**
-    *   **[字母c，输出ASCII码和它对应的大写字母](https://niaoluo.top/2023/02/21/%e5%ad%97%e6%af%8dc%ef%bc%8c%e8%be%93%e5%87%baascii%e7%a0%81%e5%92%8c%e5%ae%83%e5%af%b9%e5%ba%94%e7%9a%84%e5%a4%a7%e5%86%99%e5%ad%97%e6%af%8d/)**
-*   1
-*   1
-*   1
-*   1
-*   1
-*   1
-*   1
-*   1
-*   1
-*   1
-*   1
-*   1
-*   1
-*   1
-*   1
-*   1
-*   1
+    *   **[输出n的8进制与16进制形式](/2023/02/21/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/C%E8%AF%AD%E8%A8%80/%E8%BE%93%E5%87%BAn%E7%9A%848%E8%BF%9B%E5%88%B6%E4%B8%8E16%E8%BF%9B%E5%88%B6%E5%BD%A2%E5%BC%8F/)**
+    *   **[在20个宽度内输出x（保留3位小数](/2023/02/21/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/C%E8%AF%AD%E8%A8%80/%E5%9C%A820%E4%B8%AA%E5%AE%BD%E5%BA%A6%E5%86%85%E8%BE%93%E5%87%BAx%EF%BC%88%E4%BF%9D%E7%95%993%E4%BD%8D%E5%B0%8F%E6%95%B0/)**
+    *   **[字母c，输出ASCII码和它对应的大写字母](/2023/02/21/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/C%E8%AF%AD%E8%A8%80/%E5%AD%97%E6%AF%8Dc%EF%BC%8C%E8%BE%93%E5%87%BAascii%E7%A0%81%E5%92%8C%E5%AE%83%E5%AF%B9%E5%BA%94%E7%9A%84%E5%A4%A7%E5%86%99%E5%AD%97%E6%AF%8D/)**

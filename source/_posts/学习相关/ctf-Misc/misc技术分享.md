@@ -25,7 +25,7 @@ date: 2022-12-27 16:05:18
 
 misc审题是很重要的。出题者很有可能把关键信息藏在题目里，比如
 
-![](https://pic.niaoluo.top/%E7%BD%91%E7%AB%99%E8%B0%83%E7%94%A8/misc%E9%9C%80%E8%A6%81/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-12-27%20151928.jpg)
+![](/img/posts/ctf-misc/061-7074ff.webp)
 
 如果不看题目，绝对想不到跟F5有关系，题目中的刷新就提示了这题跟F5有关系
 
@@ -71,4 +71,4 @@ Audacity（音频分析）
 
 ## 例题
 
-[BUUCTF-Misc-九连环](https://niaoluo.top/2022/11/27/buuctf-misc-%e4%b9%9d%e8%bf%9e%e7%8e%af/)
+[BUUCTF-Misc-九连环](/2022/11/27/%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3/ctf-Misc/buuctf-misc-%E4%B9%9D%E8%BF%9E%E7%8E%AF/)
